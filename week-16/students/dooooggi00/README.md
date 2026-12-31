@@ -2,7 +2,7 @@
 
 解压后保留 bars.csv 与 report.ipynb 在同一目录。环境版本和安装命令见报告首节。用 Jupyter 打开报告，重启内核并全部运行。无需原课程仓库或券商账号。所有实现均在报告内。
 
-## 2026-12-31 制作记录（Codex 协助）
+## 2026-12-31 制作记录（AI 协助）
 
 1. 阅读 [W16 指南](https://wxyinucas.github.io/teaching-hub/#/terms/2026-fall/courses/ai-agents/weeks/week-16/guide)。命令行访问 WSL 返回 E_ACCESSDENIED，curl 未能解析课程域名。改用浏览器进入课程 GitHub，点击 Download raw file，复制原始 bars.csv。执行 Get-FileHash bars.csv，结果见报告首个输出。
 2. Windows 默认 Python 3.14.6 缺少 nbformat，尝试安装 nbclient 和 ipykernel 未成功。检查本机已有环境后改用 Miniconda 的 deep-learning 环境，Python 3.11.17。
